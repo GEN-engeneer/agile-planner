@@ -43,3 +43,5 @@ python -m unittest discover -s tests -t .
 | `stage/04-testing` | Тестирование | `tests/`, `docs/testing.md` |
 | `stage/05-deployment` | Внедрение | `CHANGELOG.md`, тег `v1.0.0` |
 | `stage/06-maintenance` | Сопровождение | исправления после выпуска |
+
+Отчёт по рейтинговой работе по Git
