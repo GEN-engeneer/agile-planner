@@ -1,0 +1,13 @@
+# Данные пользователя не хранятся в репозитории
+planner_data.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE и ОС
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
