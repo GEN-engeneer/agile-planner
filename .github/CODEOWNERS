@@ -1,0 +1,6 @@
+# Ответственные за части проекта (роли ИСР).
+# В учебном проекте все роли выполняет владелец репозитория.
+docs/requirements.md   @GEN-engeneer
+docs/architecture.md   @GEN-engeneer
+*.py                   @GEN-engeneer
+tests/                 @GEN-engeneer
